@@ -1,4 +1,12 @@
 {
+  "name": "ddg-webb-tugas",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./src/index.css -o ./src/output.css --minify",
+    "dev": "echo \"Use Vercel CLI or open src/index.html in browser\"",
+    "lint": "echo \"No lint configured\""
+  },
   "dependencies": {
     "@tailwindcss/cli": "^4.2.2",
     "tailwindcss": "^4.2.2"

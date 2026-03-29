@@ -1,5 +1,8 @@
 {
-    "rewrites": [
-        {"source": "/(.*)", "destination": "/"}
-    ]
+  "version": 3,
+  "builds": [
+    { "src": "src/index.html", "use": "@vercel/static" },
+    { "src": "src/**/*", "use": "@vercel/static" }
+  ],
+  "routes": [{ "src": "^/(.*)$", "dest": "/src/$1" }]
 }
